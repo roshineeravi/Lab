@@ -1,0 +1,3 @@
+Lisa 89.4 B
+Ali 89.0 B
+Nor 90.0 A
